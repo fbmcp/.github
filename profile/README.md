@@ -5,8 +5,8 @@
     </td>
     <td width="65%">
 
-### fbm
-fbm helps you ingest vast amounts of data lightning-fast and super cheap (with no special hardware or enterprise deployments) and allows humans and AI-agents drill-down on them efficiently while getting actionable findings.
+### fbmcp
+**fbmcp** helps you ingest vast amounts of data lightning-fast and super cheap (with no special hardware or enterprise deployments) and allows humans and AI-agents drill-down on them efficiently while getting actionable findings.
 
 - Benchmarked at: 25.08s, 269,258 rows/s, 6,752,456 rows ingested. See: https://github.com/fbmcp/ingestion-benchmarks/blob/main/data-ingestion-benchmark-2026-Dec-03.pdf
 - AI-native and agent-friendly.
