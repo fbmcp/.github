@@ -1,7 +1,7 @@
 <table>
   <tr>
     <td width="15%">
-      <img width="150" height="150" alt="fbm-logo-transparent-hopblink" src="https://github.com/user-attachments/assets/b1dc10ac-87d6-4ced-b588-37fb14373a9e" />
+      <img width="150" height="150" alt="fbm-logo-hopblink" src="https://github.com/user-attachments/assets/e22e7437-a18a-4d1b-87a8-8f41e52d2385" />
     </td>
     <td width="65%">
 
